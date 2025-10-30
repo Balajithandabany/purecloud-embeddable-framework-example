@@ -4,7 +4,7 @@ window.Framework = {
     config: {
         name:"ExampleGitHubApp",
         clientIds: {
-            'mypurecloud.com': '',
+            'usw2.pure.cloud': '6816dee5-7f27-4d82-808c-2ac548230087',
             'mypurecloud.ie': '',
             'mypurecloud.com.au': '',
             'mypurecloud.jp': '',
