@@ -15,6 +15,7 @@ window.Framework = {
             embedWebRTCByDefault: true,
             hideWebRTCPopUpOption: false,
             enableCallLogs: true,
+            dedicatedLoginWindow: true,
             enableTransferContext: true,
             hideCallLogSubject: true,
             hideCallLogContact: false,
